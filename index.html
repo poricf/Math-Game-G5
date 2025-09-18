@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Game - Division & Multiplication Fun!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>🧮 Math Adventure Game 🧮</h1>
+            <div class="score-board">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="streak">Streak: <span id="streak">0</span></div>
+            </div>
+        </header>
+
+        <main class="game-area">
+            <div class="question-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <h2 id="question-text">Ready to start?</h2>
+                <div class="answer-input-container">
+                    <input type="number" id="answer-input" placeholder="Your answer here..." step="0.01">
+                    <button id="submit-btn">Submit</button>
+                </div>
+            </div>
+
+            <div class="feedback-container">
+                <div id="feedback" class="feedback"></div>
+            </div>
+
+            <div class="controls">
+                <button id="new-question-btn" class="primary-btn">New Question</button>
+                <button id="reset-score-btn" class="secondary-btn">Reset Score</button>
+            </div>
+
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="stat-label">Correct:</span>
+                    <span id="correct-count">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Total:</span>
+                    <span id="total-count">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Accuracy:</span>
+                    <span id="accuracy">0%</span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>🌟 Great job practicing math! Keep going! 🌟</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
